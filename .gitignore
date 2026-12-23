@@ -1,0 +1,4 @@
+data/roads/
+__pycache__/
+*.pyc
+.venv/
