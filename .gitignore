@@ -2,3 +2,4 @@ data/roads/
 __pycache__/
 *.pyc
 .venv/
+data/ommas/raw/
