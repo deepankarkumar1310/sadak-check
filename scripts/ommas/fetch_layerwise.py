@@ -9,6 +9,8 @@ and then uses the report viewer's own export link to download the road-level tab
 
 Usage:
   python scripts/ommas/fetch_layerwise.py --state 5 --state-name Bihar --district 62 --years 2017-2025 --month 12
+  python scripts/ommas/fetch_layerwise.py --state 5 --state-name Bihar --district 62 --years 2019-2020 --months 1-12
+(Every month of two years takes about 6 minutes; files already downloaded are skipped.)
 State and district codes are OMMAS's own (Bihar = 5, Begusarai = 62); --list-districts 5 prints them.
 Output: data/ommas/raw/layerwise_s<state>_d<district>_<year>_<month>.csv (exactly as OMMAS exports it).
 """
@@ -113,6 +115,7 @@ def main():
     ap.add_argument("--district", type=int)
     ap.add_argument("--years", default="2017-2025")
     ap.add_argument("--month", type=int, default=12)
+    ap.add_argument("--months", help="several months, e.g. 1-12 (overrides --month)")
     ap.add_argument("--out", type=Path, default=Path("data/ommas/raw"))
     ap.add_argument("--list-districts", type=int, metavar="STATE")
     a = ap.parse_args()
@@ -126,19 +129,20 @@ def main():
     names = dict(list_districts(a.state))
     dname = names[a.district]
     a.out.mkdir(parents=True, exist_ok=True)
+    months = years(a.months) if a.months else [a.month]
     for y in years(a.years):
-        out = a.out / f"layerwise_s{a.state}_d{a.district}_{y}_{a.month:02d}.csv"
-        if out.exists():
-            print(f"{y}-{a.month:02d}: already have {out.name}")
-            continue
-        try:
-            csv, _ = road_level_csv(a.state, a.state_name, a.district, dname, y, a.month)
-        except Exception as e:  # keep going; one bad year shouldn't stop the rest
-            print(f"{y}-{a.month:02d}: FAILED {e}")
-            continue
-        out.write_text(csv, encoding="utf-8")
-        print(f"{y}-{a.month:02d}: {len(csv.splitlines())} lines -> {out}")
-
+        for mo in months:
+            out = a.out / f"layerwise_s{a.state}_d{a.district}_{y}_{mo:02d}.csv"
+            if out.exists():
+                print(f"{y}-{mo:02d}: already have {out.name}")
+                continue
+            try:
+                csv, _ = road_level_csv(a.state, a.state_name, a.district, dname, y, mo)
+            except Exception as e:  # keep going; one bad month shouldn't stop the rest
+                print(f"{y}-{mo:02d}: FAILED {e}")
+                continue
+            out.write_text(csv, encoding="utf-8")
+            print(f"{y}-{mo:02d}: {len(csv.splitlines())} lines -> {out}")
 
 if __name__ == "__main__":
     main()
