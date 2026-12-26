@@ -1,35 +1,34 @@
 # OMMAS downloader
 
-OMMAS only answers Indian networks, so this runs on your own computer.
+Downloads the OMMAS **Layer Wise Length – Inprogress Road (Workwise)** report at road level, for any
+state, district, year and month. No browser and no extra packages: plain Python 3.
 
-## One-time setup
-
-```bash
-pip install playwright pandas lxml
-playwright install chromium
-```
-
-## Download a district
-
-From the repo folder:
+OMMAS has moved to **https://pmgsy.dord.gov.in** and only answers Indian networks, so run this on a
+computer in India.
 
 ```bash
-python scripts/ommas/download_layerwise.py --state Bihar --district Begusarai --years 2017-2025 --month December
+python scripts/ommas/fetch_layerwise.py --list-districts 5
+```
+```bash
+python scripts/ommas/fetch_layerwise.py --state 5 --state-name Bihar --district 62 --years 2017-2025 --month 12
+```
+```bash
+python scripts/ommas/tidy_layerwise.py "data/ommas/raw/layerwise_s5_d62_*.csv" --out data/ommas/begusarai_layerwise_dec2017_2025.csv
 ```
 
-1. A Chrome window opens on OMMAS. Click through to **Layer Wise Length – Inprogress Road (Workwise)**,
-   but don't pick anything in the dropdowns.
-2. Press **Enter** in the terminal.
-3. Watch: for each year it picks the dropdowns, presses View, clicks the district to reach the road rows
-   and saves `data/ommas/raw/begusarai_<year>_dec.csv` (plus the page HTML).
+## How it works
 
-Add `--scheme "PMGSY-I"` to pick a scheme (type it as the dropdown shows it).
+The report is a SQL Server Reporting Services (SSRS) report shown through
+`/MvcReportViewer.aspx?_r=/PMGSYCitizen/LayerWiseLength&Level=2&State=..&District=..&Year=..&Month=..`.
+Road rows only appear after clicking the state and then the district inside the report. The script
+makes those clicks itself (SSRS "Drillthrough" postbacks), then downloads the table through the
+viewer's own CSV export link. It waits 2 seconds between requests.
 
-## If it gets stuck
+OMMAS block codes are the same as `BLOCK_ID` in the GeoSadak road lines, which helps matching.
 
-Run it with `--inspect`, open the report, then follow the prompts and view one year by hand. That
-records the page's dropdowns (`inspect.json`) and the requests the page makes (`network_log.jsonl`),
-which is enough to fix the script. The network log can also show the report's data URL, which would
-let a later version skip the browser entirely and download whole states.
+## Notes on the data
 
-`data/ommas/raw/` is not committed; copy the CSVs you want to keep into `data/ommas/`.
+- This report lists roads that were **in progress** in the chosen month, with the km of each layer
+  done by then. A road drops out of later months once it is finished, so one month is a snapshot;
+  several months together give a timeline.
+- `status_now` is the road's status **today**, not in the report month.

@@ -46,8 +46,9 @@ Full table: [`results/m1_summary.md`](results/m1_summary.md).
 
 - The question becomes "**was this road surfaced when the records say it was?**". Surfacing should make
   the strip darker in visible and infrared light; that needs a new measure.
-- The OMMAS layer report, exported for December of each year, gives the year each road's surface
-  course was laid. That is the ground truth to test the new measure against.
+- The OMMAS layer report, downloaded for December 2017–2025 (60 roads, 118 road-years in
+  [`data/ommas/begusarai_layerwise_dec2017_2025.csv`](data/ommas/begusarai_layerwise_dec2017_2025.csv)),
+  shows in which year each road's layers were laid. That is the ground truth to test the new measure against.
 - Roads sanctioned 2019-20 onward are mostly upgrades (MRL), which makes them good surfacing test cases.
 
 ## Run it
@@ -62,15 +63,18 @@ python scripts/04_summary.py results/m1_matches.json results/m1_timelines.json >
 
 Step 3 reads satellite images over the internet and takes a few minutes.
 
+To download OMMAS records for any district and year, see [`scripts/ommas/`](scripts/ommas/) (runs on a
+computer in India; plain Python, no browser).
+
 ## Data and licences
 
 | Data | Source | Licence |
 |---|---|---|
-| Road records | OMMAS, PMGSY (NRIDA), typed from the on-screen report for December 2020 | Government Open Data License – India |
+| Road records | OMMAS, PMGSY (NRIDA), Layer Wise Length report, downloaded from pmgsy.dord.gov.in with `scripts/ommas/fetch_layerwise.py` | Government Open Data License – India |
 | Road lines | PMGSY GeoSadak road network, via the bharatlas mirror | Government Open Data License – India |
 | Satellite images | Copernicus Sentinel-2 L2A, via Earth Search (AWS open data) | Copernicus open licence |
 
-`data/ommas/begusarai_layerwise_dec2020.csv` was typed from a screenshot of the report, so check it
-against OMMAS before relying on it.
+`data/ommas/begusarai_layerwise_dec2020.csv` (used by milestone 1) was first typed from a screenshot;
+it has since been checked against the official export and one typo fixed.
 
 Code: MIT.
