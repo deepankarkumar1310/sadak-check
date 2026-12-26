@@ -53,8 +53,9 @@ def event_study(res, out):
     for ax in axes:
         ax.set_ylim(-lim, lim)
         ax.annotate("work recorded", xy=(0, lim * 0.92), xytext=(0.25, lim * 0.92), color=INK, fontsize=8, va="center")
-    n = res["measures"]["soil index"]["roads_tested"]
-    fig.suptitle(f"No step in the images when the records say a road was surfaced ({n} roads; line = average, band = 90% range)",
+    n = max(v["roads"] for v in res["measures"]["soil index"]["event_study"].values())
+    fig.suptitle(f"No clear step in the images when the records say a road was surfaced (up to {n} roads per point; "
+                 "line = average, band = 90% range)",
                  color=INK, fontsize=11, x=0.01, ha="left")
     fig.tight_layout(rect=(0, 0, 1, 0.93))
     fig.savefig(out, facecolor="white")

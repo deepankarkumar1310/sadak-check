@@ -8,7 +8,9 @@ points to roads worth a closer look on the ground. It cannot judge construction 
 cannot see is not evidence of wrongdoing (trees, clouds, narrow roads and misplaced map lines all hide
 real roads).
 
-> Status: **milestone 1 (feasibility) done** on 12 roads in Begusarai district, Bihar. Results below.
+> Status: **milestone 2 done** (Begusarai district, Bihar: 100 roads in the records, 69 matched to the
+> map). Main finding: free 10 m images show *where* these village roads run, but not *when* they were
+> surfaced. Results below.
 
 ## How it works
 
@@ -42,14 +44,65 @@ that change.
 
 Full table: [`results/m1_summary.md`](results/m1_summary.md).
 
+## Milestone 2 results (Begusarai, 69 roads)
+
+**Question.** When OMMAS says a road was surfaced, does the satellite image of that road change then?
+
+**Records.** The OMMAS layer report for every month from January 2017 to December 2025 (108 reports).
+Monthly reports catch roads that started and finished between two Decembers, so they cover **100
+roads** instead of 60. Kept as one row per change: [`data/ommas/begusarai_layer_events.csv`](data/ommas/begusarai_layer_events.csv)
+(380 rows). 69 of the 100 roads matched a map line, using the block code that OMMAS and the map share,
+the `L0xx` road codes, and the names. Most of the 31 misses (23) are upgrades sanctioned in 2019-20 or
+later, whose names do not match the older map lines.
+
+**Images.** For each road, 200 m pieces, two seasons a year (dry Feb–Apr and post-monsoon late
+Oct–Dec), 2017–2025: 21,222 cross-road profiles from 15 points between 50 m left and 50 m right of
+the road line, in six bands. Five measures were tried, including a bare-soil index (earth and gravel are
+bright in short-wave infrared; bitumen is dark).
+
+**The test.** For each road, the change from the seasons before the recorded work to the seasons after
+it, against that road's normal year-to-year spread. Then the same thing at made-up dates. If the
+images could confirm surfacing, roads would look darker at the real dates much more often.
+
+| measure | roads tested | darker at the recorded date | darker at made-up dates |
+|---|---|---|---|
+| bare-soil index | 32 | 16% (5 roads) | 7–10% |
+| SWIR 1.6 µm | 32 | 6% | 3–10% |
+| red | 32 | 9% | 4–9% |
+
+**Result: the images cannot confirm or contradict the records, road by road.** 5 of 32 roads got
+darker at the recorded date where 2–3 would by chance. A gap that small happens by luck about
+1 time in 5 to 1 time in 20, and it is nowhere near enough to judge a single road. Lined up on the
+work date and averaged over up to 46 roads, there is no clear step either. At most there is a slight
+darkening two years later (about 0.002 in SWIR reflectance). That is about 25 times smaller than the
+roughly 0.05 drop expected if a 3.75 m strip inside a 10 m pixel went from gravel to fresh bitumen.
+
+![event study](results/m2_event_study.png)
+
+**Why.** The road is narrower than a pixel. A single-lane PMGSY road is 3.75 m wide and a Sentinel-2
+pixel is 10 m. What the images show is a faint band about 40 m wide: the road together with the houses,
+trees and bare earth along it. That band is what made roads "visible" in milestone 1, and it hardly
+changes when the 3.75 m strip in its middle is surfaced. New bitumen also greys under dust within months.
+After the monsoon even the band nearly disappears.
+
+![cross-road profile](results/m2_cross_profile.png)
+
+**A note on the records.** 22 of the 100 roads show their *completed* length rising while the surface
+column stays at 0 km throughout. All 22 were sanctioned in 2020-21 or later (PMGSY-III), so this looks
+like how the report is filled in for that scheme, not anything about the roads. For these the test dates
+the work by completed length.
+
+Full table, road by road: [`results/m2_summary.md`](results/m2_summary.md).
+
 ## What this changes
 
-- The question becomes "**was this road surfaced when the records say it was?**". Surfacing should make
-  the strip darker in visible and infrared light; that needs a new measure.
-- The OMMAS layer report, downloaded for December 2017–2025 (60 roads, 118 road-years in
-  [`data/ommas/begusarai_layerwise_dec2017_2025.csv`](data/ommas/begusarai_layerwise_dec2017_2025.csv)),
-  shows in which year each road's layers were laid. That is the ground truth to test the new measure against.
-- Roads sanctioned 2019-20 onward are mostly upgrades (MRL), which makes them good surfacing test cases.
+- **Free 10 m images can answer "is there a road corridor here?" but not "was this road surfaced, and
+  when?"** for single-lane village roads. Sadak Check should not claim to check surfacing with them.
+- What they can still do at scale: flag roads where the records say a road exists but no corridor shows
+  up at all. In milestone 1, 71–81% of real roads in Bihar farmland stood out, against about 9% of lines
+  moved off the road.
+- Checking surfacing needs sharper images (about 1–3 m), even for a sample of roads, or a ground check.
+  The monthly records are ready to test any such source against.
 
 ## Run it
 
@@ -62,6 +115,17 @@ python scripts/04_summary.py results/m1_matches.json results/m1_timelines.json >
 ```
 
 Step 3 reads satellite images over the internet and takes a few minutes.
+
+Milestone 2:
+
+```bash
+python scripts/05_match_roads.py data/ommas/begusarai_layer_events.csv data/ommas/begusarai_blocks.csv data/roads/begusarai.csv results/m2_matches.json
+python scripts/06_surface_timelines.py results/m2_matches.json results/m2_profiles.npz
+python scripts/07_records_vs_images.py data/ommas/begusarai_layer_events.csv results/m2_matches.json results/m2_records_vs_images.json results/m2_profiles.npz
+python scripts/08_report.py results/m2_records_vs_images.json data/ommas/begusarai_layer_events.csv results results/m2_profiles.npz
+```
+
+Step 6 reads about 1,240 road-seasons of images and takes over an hour.
 
 To download OMMAS records for any district and year, see [`scripts/ommas/`](scripts/ommas/) (runs on a
 computer in India; plain Python, no browser).
