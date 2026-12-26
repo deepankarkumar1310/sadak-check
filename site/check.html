@@ -46,6 +46,8 @@ button:focus-visible,a:focus-visible,label:focus-within,input:focus-visible{outl
 .choice input:checked+label{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .note{font:inherit;font-size:16px;width:100%;min-height:44px;padding:8px 10px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink)}
 .saved{font-size:13px;color:var(--ink2);margin:0}.saved:empty{display:none}
+#status.warn,.saved.warn{color:var(--brick);font-weight:600}
+#status.warn{font-size:16px}
 @media(prefers-reduced-motion:no-preference){.bar i{transition:width .3s}}
 </style>
 </head>
@@ -90,8 +92,10 @@ const wb = (p, q) => "https://livingatlas.arcgis.com/wayback/#mapCenter=" + p.lo
 const swipe = (p, r) => wb(p, "&mode=swipe&swipeWidget=" + r.before.rel + "%2C" + r.after.rel);
 const one = (p, rel) => wb(p, "&mode=explore&active=" + rel);
 const LOOKS = [["earth","Earth or gravel"],["blacktop","Black-top"],["unsure","Can't tell"]];
-const marks = {};
+const marks = {}, state = {}; // state: the line under each card, "Saved ..." only once the store confirms
 let db = null, filter = "all", canSave = false;
+const when = t => new Date(t).toLocaleString();
+function setStatus(text, warn) { $("status").textContent = text; $("status").classList.toggle("warn", !!warn); }
 
 function question(r, which, c) {
   const name = r.id + "-" + which;
@@ -121,7 +125,8 @@ function paint() {
     el.hidden = (filter === "todo" && done) || (filter === "done" && !done);
     for (const w of ["before", "after"]) for (const [v] of LOOKS) { const i = $(`${r.id}-${w}-${v}`); if (i) i.checked = m[w] === v; }
     const note = $(r.id + "-note"); if (document.activeElement !== note) note.value = m.note || "";
-    $(r.id + "-saved").textContent = m.updated ? "Saved " + new Date(m.updated).toLocaleString() : "";
+    $(r.id + "-saved").textContent = state[r.id] || "";
+    $(r.id + "-saved").classList.toggle("warn", (state[r.id] || "").startsWith("Not saved"));
   }
 }
 $("cards").innerHTML = roads.map(card).join("");
@@ -134,11 +139,13 @@ const queue = {};
 async function save(id, change) {
   const r = roads.find(x => x.id === id);
   const body = Object.assign({}, marks[id] || {}, change, { road: r.name, block: r.block, before_date: r.before ? r.before.d : null, after_date: r.after.d, updated: Date.now() });
-  marks[id] = body; paint();
-  if (!db || !canSave) { $(id + "-saved").textContent = "Not saved: saved marks are not reachable in this view"; return; }
+  marks[id] = body;
+  if (!db || !canSave) { state[id] = "Not saved: open this page on claude.ai while signed in"; paint(); return; }
+  state[id] = "Saving…"; paint();
   queue[id] = (queue[id] || Promise.resolve()).then(async () => {
-    try { await db.doc("marks/" + id).set(body); }
-    catch (e) { $(id + "-saved").textContent = e && e.code === "invalid_argument" ? "Not saved: this view can't change saved marks" : "Not saved, try again"; }
+    try { await db.doc("marks/" + id).set(body); state[id] = "Saved " + when(body.updated); }
+    catch (e) { state[id] = e && e.code === "invalid_argument" ? "Not saved: this view can't change saved marks" : "Not saved, choose again"; }
+    paint();
   });
 }
 $("cards").addEventListener("change", e => {
@@ -148,14 +155,17 @@ $("cards").addEventListener("change", e => {
 });
 
 (async () => {
-  const timer = setTimeout(() => { $("status").textContent = "Saved marks can't be reached yet. Marks you make now may not be kept."; }, 10000);
+  const timer = setTimeout(() => setStatus("Saving can't connect yet. Marks you make now won't be kept.", true), 10000);
   db = await window.claude?.use?.("db");
-  if (!db) { clearTimeout(timer); $("status").textContent = "Saved marks aren't available here, so marks won't be kept. Open the page on claude.ai while signed in."; return; }
+  if (!db) { clearTimeout(timer); setStatus("Saving is off here, so marks won't be kept. Open this page on claude.ai while signed in.", true); return; }
   db.collection("marks").onSnapshot(snap => {
-    for (const d of snap.docs) if (roads.some(r => r.id === d.id)) marks[d.id] = Object.assign({}, d.data());
-    if (!snap.metadata.fromCache) { clearTimeout(timer); canSave = true; $("status").textContent = "Marks save as you choose them."; }
+    for (const d of snap.docs) if (roads.some(r => r.id === d.id)) {
+      marks[d.id] = Object.assign({}, d.data());
+      if (!d.metadata.fromCache && !d.metadata.hasPendingWrites && marks[d.id].updated) state[d.id] = "Saved " + when(marks[d.id].updated);
+    }
+    if (!snap.metadata.fromCache) { clearTimeout(timer); canSave = true; setStatus("Marks save as you choose them."); }
     paint();
-  }, err => { clearTimeout(timer); $("status").textContent = "Saved marks stopped updating. Reopen the page to continue."; });
+  }, err => { clearTimeout(timer); canSave = false; setStatus("Saving stopped. Reopen the page to continue.", true); });
 })();
 }
 </script>
