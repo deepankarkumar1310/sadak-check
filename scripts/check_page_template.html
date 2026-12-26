@@ -4,49 +4,38 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sharp-image road check</title>
-<meta name="claude:search" content="A checking tool for rural roads in Begusarai, Bihar. Each road card shows what government records say about when the road was surfaced, a timeline of sharp satellite captures, and a link that opens a before-and-after swipe view in Esri's Wayback viewer. The person marks whether the road looks like earth or gravel, or black-top, before and after, and the marks are saved.">
+<meta name="claude:search" content="Road check for Begusarai, Bihar: open each road's older and newer satellite image in Esri's Wayback viewer and mark whether the road looks like earth or gravel, or black-top. Marks are saved.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#fff,#221f1c);--ink:light-dark(#141210,#f1ede7);--ink2:light-dark(#5d5750,#b3aba1);--rule:light-dark(#d4cfc7,#3a352f);--brick:light-dark(#c8371e,#e8664c);--work:light-dark(#f3c9bd,#5a2a1f);--earth:light-dark(#b9905a,#c9a06a);--top:light-dark(#2b2b2b,#d9d9d9)}
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#fff,#221f1c);--ink:light-dark(#141210,#f1ede7);--ink2:light-dark(#5d5750,#b3aba1);--rule:light-dark(#d4cfc7,#3a352f);--brick:light-dark(#c8371e,#e8664c);--earth:light-dark(#b9905a,#c9a06a);--top:light-dark(#2b2b2b,#d9d9d9)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
 .band{padding-block:clamp(24px,4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:1240px;margin:0 auto}
-h1{font-size:clamp(32px,4.6vw,48px);line-height:1.05;margin:0 0 12px;font-weight:700;max-width:22ch}
-.lede{max-width:68ch;margin:0 0 20px;color:var(--ink2)}
+h1{font-size:clamp(32px,4.6vw,48px);line-height:1.05;margin:0 0 10px;font-weight:700}
+.lede{max-width:60ch;margin:0 0 20px;color:var(--ink2)}
 .top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px;align-items:start}
 @media(max-width:820px){.top{grid-template-columns:minmax(0,1fr)}}
 .count{font-size:clamp(40px,6vw,64px);font-weight:700;line-height:1}
 .count small{font-size:18px;font-weight:600;color:var(--ink2)}
 .bar{height:10px;background:var(--rule);border-radius:5px;overflow:hidden;margin:12px 0 6px}
 .bar i{display:block;height:100%;background:var(--brick);width:0}
-.how{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:16px 18px}
-.how h2{font-size:17px;margin:0 0 8px}
-.how ul{margin:0;padding-left:20px}
-.how li{margin:4px 0}
-.sw{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:6px}
+.key{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:14px 18px;margin:0;list-style:none;display:grid;gap:6px}
+.sw{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:8px;border:1px solid var(--rule)}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
 .filters button,.choice label{font:inherit;font-size:15px;min-height:44px;padding:8px 14px;border:1px solid var(--rule);background:var(--panel);color:var(--ink);border-radius:8px;cursor:pointer}
 .filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 button:focus-visible,a:focus-visible,label:focus-within,input:focus-visible{outline:3px solid var(--brick);outline-offset:2px}
 #status{font-size:14px;color:var(--ink2);margin:0 0 12px}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));gap:16px}
-.card{background:var(--panel);border:1px solid var(--rule);border-radius:12px;padding:18px;display:grid;gap:12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:12px;padding:18px;display:grid;gap:14px;align-content:start}
 .card.done{border-color:var(--ink2)}
 .card h3{font-size:19px;line-height:1.2;margin:0}
 .meta{font-size:14px;color:var(--ink2);margin:2px 0 0}
-.rec{margin:0;font-size:15px}
-.rec b{color:var(--brick)}
-.tl{position:relative;height:58px;margin:4px 6px 0}
-.tl .axis{position:absolute;left:0;right:0;top:22px;height:2px;background:var(--rule)}
-.tl .work{position:absolute;top:14px;height:18px;background:var(--work);border-radius:3px;min-width:4px}
-.tl .cap{position:absolute;top:16px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--panel);border:2px solid var(--ink2)}
-.tl .cap.pick{background:var(--ink);border-color:var(--ink)}
-.tl .yr{position:absolute;top:36px;font-size:13px;color:var(--ink2);transform:translateX(-50%)}
-.go{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.go{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
 .go a{color:var(--ink)}
 .go a.main{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:8px;background:var(--brick);color:#fff;text-decoration:none;font-weight:600}
 .q{display:grid;gap:6px;border:0;padding:0;margin:0}
@@ -57,10 +46,6 @@ button:focus-visible,a:focus-visible,label:focus-within,input:focus-visible{outl
 .choice input:checked+label{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .note{font:inherit;font-size:16px;width:100%;min-height:44px;padding:8px 10px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink)}
 .saved{font-size:13px;color:var(--ink2);margin:0}.saved:empty{display:none}
-details.all{font-size:14px}
-details.all summary{cursor:pointer;color:var(--ink2);min-height:32px}
-details.all ol{margin:6px 0 0;padding-left:20px}
-footer{font-size:14px;color:var(--ink2)}
 @media(prefers-reduced-motion:no-preference){.bar i{transition:width .3s}}
 </style>
 </head>
@@ -68,20 +53,17 @@ footer{font-size:14px;color:var(--ink2)}
 <header class="band">
 <div class="wrap top">
 <div>
-<h1>Was the road surfaced when the records say?</h1>
-<p class="lede">Each card is one PMGSY road in Begusarai. Open it in Esri's Wayback viewer: the older image is on the left, the newer on the right, and you drag the slider between them. Then mark what the road looks like in each. The records are the government's OMMAS layer reports; a road that looks different from them is a road to check on the ground, nothing more.</p>
+<h1>Road check</h1>
+<p class="lede">Open a road, look at the older image (left) and the newer image (right), drag the slider between them, and mark what the road looks like in each.</p>
 <div class="count" id="count">0 <small>of 0 roads marked</small></div>
 <div class="bar"><i id="bar"></i></div>
 </div>
-<aside class="how">
-<h2>What to look for</h2>
-<ul>
-<li><span class="sw" style="background:var(--top)"></span><b>Black-top</b>: a dark grey or black strip about 4 m wide with clean, straight edges.</li>
-<li><span class="sw" style="background:var(--earth)"></span><b>Earth or gravel</b>: light brown or pale grey, often with ruts, puddles or ragged edges.</li>
-<li>The view opens on the road's map line. The road itself may be up to about 30 m to one side; follow the strip that runs the way the road goes.</li>
-<li>Clouds, haze, trees, a blurry image or no road in sight: choose <b>Can't tell</b>.</li>
+<ul class="key">
+<li><span class="sw" style="background:var(--top)"></span><b>Black-top</b>: dark grey or black strip, straight edges</li>
+<li><span class="sw" style="background:var(--earth)"></span><b>Earth or gravel</b>: light brown or pale grey, rough edges</li>
+<li><span class="sw" style="background:var(--panel)"></span><b>Can't tell</b>: clouds, trees, blurry, or no road in sight</li>
+<li class="meta">The road may sit a little to one side of the centre.</li>
 </ul>
-</aside>
 </div>
 </header>
 <main class="band" style="padding-top:0">
@@ -95,9 +77,6 @@ footer{font-size:14px;color:var(--ink2)}
 <div class="cards" id="cards"></div>
 </div>
 </main>
-<footer class="band" style="padding-top:0">
-<div class="wrap">Images: Esri World Imagery Wayback (Esri, Vantor, Earthstar Geographics, and the GIS User Community), viewed in Esri's own app. Records: OMMAS, PMGSY (NRIDA). Road lines: PMGSY GeoSadak. Sadak Check is a triage aid: it does not judge construction quality or anyone's conduct.</div>
-</footer>
 <script>
 {
 const DATA = /*DATA*/null;
@@ -107,8 +86,6 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt
 const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 const ym = s => MON[+s.slice(5,7)-1] + " " + s.slice(0,4);
 const day = s => +s.slice(8,10) + " " + ym(s);
-const T0 = 2010, T1 = 2026.5;
-const pos = s => ((+s.slice(0,4) + (+s.slice(5,7)-1)/12 + (s.length > 7 ? (+s.slice(8,10)-1)/365 : 0)) - T0) / (T1 - T0) * 100;
 const wb = (p, q) => "https://livingatlas.arcgis.com/wayback/#mapCenter=" + p.lon.toFixed(6) + "%2C" + p.lat.toFixed(6) + "%2C" + Z + q;
 const swipe = (p, r) => wb(p, "&mode=swipe&swipeWidget=" + r.before.rel + "%2C" + r.after.rel);
 const one = (p, rel) => wb(p, "&mode=explore&active=" + rel);
@@ -116,40 +93,21 @@ const LOOKS = [["earth","Earth or gravel"],["blacktop","Black-top"],["unsure","C
 const marks = {};
 let db = null, filter = "all", canSave = false;
 
-function recText(r) {
-  const w = r.work, layer = w.layer === "surface" ? "surface layer" : "completed length";
-  const when = !w.first_rise ? "" : w.first_rise === w.reached_90pct ? `in ${ym(w.first_rise)}` : `between ${ym(w.first_rise)} and ${ym(w.reached_90pct)}`;
-  if (w.first_rise) return `Records: ${layer} went from ${w.km_before.toFixed(2)} to <b>${w.km_after.toFixed(2)} km</b> ${when}.`;
-  return `Records: surface layer already complete (<b>${w.km_after.toFixed(2)} km</b>) by ${ym(w.done_by)}.`;
-}
-function timeline(r) {
-  const w = r.work, yrs = [2010,2014,2018,2022,2026];
-  let h = '<div class="axis"></div>';
-  if (w.first_rise) { const a = pos(w.first_rise), b = pos(w.reached_90pct) + 100/12/(T1-T0); h += `<div class="work" style="left:${a}%;width:${Math.max(b-a,0.6)}%" title="work recorded"></div>`; }
-  for (const c of r.caps) if (c.d >= "2010") h += `<div class="cap${(r.before && c.d === r.before.d) || c.d === r.after.d ? " pick" : ""}" style="left:${pos(c.d)}%" title="${esc(day(c.d))}"></div>`;
-  for (const y of yrs) h += `<div class="yr" style="left:${pos(y + "-01")}%">${y}</div>`;
-  return `<div class="tl" role="img" aria-label="Work recorded and sharp image dates">${h}</div>`;
-}
 function question(r, which, c) {
   const name = r.id + "-" + which;
-  return `<fieldset class="q"><legend>${which === "before" ? "Before" : "After"}: ${esc(day(c.d))}${c.s ? ` <span class="meta">(${esc(c.s)}, ${c.m ?? "?"} m)</span>` : ""}</legend><div class="choice">` +
+  const label = !r.before ? "Image" : which === "before" ? "Older image" : "Newer image";
+  return `<fieldset class="q"><legend>${label}: ${esc(day(c.d))}</legend><div class="choice">` +
     LOOKS.map(([v, t]) => `<input type="radio" id="${name}-${v}" name="${name}" value="${v}" data-road="${r.id}" data-which="${which}"><label for="${name}-${v}">${t}</label>`).join("") + `</div></fieldset>`;
 }
 function card(r) {
-  const mid = r.points[1], q1 = r.points[0], q3 = r.points[2];
-  const links = r.before
-    ? `<a class="main" href="${esc(swipe(mid, r))}" target="_blank" rel="noopener">Compare ${esc(ym(r.before.d))} with ${esc(ym(r.after.d))}</a><a href="${esc(swipe(q1, r))}" target="_blank" rel="noopener">¼ along</a><a href="${esc(swipe(q3, r))}" target="_blank" rel="noopener">¾ along</a>`
-    : `<a class="main" href="${esc(one(mid, r.after.rel))}" target="_blank" rel="noopener">Open the ${esc(ym(r.after.d))} image</a><a href="${esc(one(q1, r.after.rel))}" target="_blank" rel="noopener">¼ along</a><a href="${esc(one(q3, r.after.rel))}" target="_blank" rel="noopener">¾ along</a>`;
-  const all = r.caps.map(c => `<li><a href="${esc(one(mid, c.rel))}" target="_blank" rel="noopener">${esc(day(c.d))}</a> ${c.s ? esc(c.s) + ", " + (c.m ?? "?") + " m" : ""}</li>`).join("");
+  const [q1, mid, q3] = r.points;
+  const url = p => r.before ? swipe(p, r) : one(p, r.after.rel);
   return `<article class="card" id="${r.id}">
-<div><h3>${esc(r.name)}</h3><p class="meta">${esc(r.block)} block · ${esc(r.km)} km · sanctioned ${esc(r.sanction)}</p></div>
-<p class="rec">${recText(r)}</p>
-${timeline(r)}
-<div class="go">${links}</div>
+<div><h3>${esc(r.name)}</h3><p class="meta">${esc(r.block)} block · ${esc(r.km)} km</p></div>
+<div class="go"><a class="main" href="${esc(url(mid))}" target="_blank" rel="noopener">${r.before ? "Open images" : "Open image"}</a><a href="${esc(url(q1))}" target="_blank" rel="noopener">¼ along</a><a href="${esc(url(q3))}" target="_blank" rel="noopener">¾ along</a></div>
 ${r.before ? question(r, "before", r.before) : ""}${question(r, "after", r.after)}
-<input class="note" id="${r.id}-note" placeholder="Note (optional), e.g. black-top only on the first half" aria-label="Note for ${esc(r.name)}">
+<input class="note" id="${r.id}-note" placeholder="Note (optional)" aria-label="Note for ${esc(r.name)}">
 <p class="saved" id="${r.id}-saved"></p>
-<details class="all"><summary>All ${r.caps.length} sharp images of this road</summary><ol>${all}</ol></details>
 </article>`;
 }
 function complete(r) { const m = marks[r.id]; return !!m && !!m.after && (!r.before || !!m.before); }
@@ -192,7 +150,7 @@ $("cards").addEventListener("change", e => {
 (async () => {
   const timer = setTimeout(() => { $("status").textContent = "Saved marks can't be reached yet. Marks you make now may not be kept."; }, 10000);
   db = await window.claude?.use?.("db");
-  if (!db) { clearTimeout(timer); $("status").textContent = "Saved marks aren't available in this view, so marks won't be kept. Open the page on claude.ai while signed in."; return; }
+  if (!db) { clearTimeout(timer); $("status").textContent = "Saved marks aren't available here, so marks won't be kept. Open the page on claude.ai while signed in."; return; }
   db.collection("marks").onSnapshot(snap => {
     for (const d of snap.docs) if (roads.some(r => r.id === d.id)) marks[d.id] = Object.assign({}, d.data());
     if (!snap.metadata.fromCache) { clearTimeout(timer); canSave = true; $("status").textContent = "Marks save as you choose them."; }
