@@ -56,7 +56,7 @@ button:focus-visible,a:focus-visible,label:focus-within,input:focus-visible{outl
 .choice label{display:inline-flex;align-items:center}
 .choice input:checked+label{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .note{font:inherit;font-size:16px;width:100%;min-height:44px;padding:8px 10px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink)}
-.saved{font-size:13px;color:var(--ink2)}
+.saved{font-size:13px;color:var(--ink2);margin:0}.saved:empty{display:none}
 details.all{font-size:14px}
 details.all summary{cursor:pointer;color:var(--ink2);min-height:32px}
 details.all ol{margin:6px 0 0;padding-left:20px}
@@ -107,7 +107,7 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt
 const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 const ym = s => MON[+s.slice(5,7)-1] + " " + s.slice(0,4);
 const day = s => +s.slice(8,10) + " " + ym(s);
-const T0 = 2014, T1 = 2026.5;
+const T0 = 2010, T1 = 2026.5;
 const pos = s => ((+s.slice(0,4) + (+s.slice(5,7)-1)/12 + (s.length > 7 ? (+s.slice(8,10)-1)/365 : 0)) - T0) / (T1 - T0) * 100;
 const wb = (p, q) => "https://livingatlas.arcgis.com/wayback/#mapCenter=" + p.lon.toFixed(6) + "%2C" + p.lat.toFixed(6) + "%2C" + Z + q;
 const swipe = (p, r) => wb(p, "&mode=swipe&swipeWidget=" + r.before.rel + "%2C" + r.after.rel);
@@ -118,14 +118,15 @@ let db = null, filter = "all", canSave = false;
 
 function recText(r) {
   const w = r.work, layer = w.layer === "surface" ? "surface layer" : "completed length";
-  if (w.first_rise) return `Records: ${layer} went from ${w.km_before.toFixed(2)} to <b>${w.km_after.toFixed(2)} km</b> between ${ym(w.first_rise)} and ${ym(w.reached_90pct)}.`;
+  const when = !w.first_rise ? "" : w.first_rise === w.reached_90pct ? `in ${ym(w.first_rise)}` : `between ${ym(w.first_rise)} and ${ym(w.reached_90pct)}`;
+  if (w.first_rise) return `Records: ${layer} went from ${w.km_before.toFixed(2)} to <b>${w.km_after.toFixed(2)} km</b> ${when}.`;
   return `Records: surface layer already complete (<b>${w.km_after.toFixed(2)} km</b>) by ${ym(w.done_by)}.`;
 }
 function timeline(r) {
-  const w = r.work, yrs = [2014,2016,2018,2020,2022,2024,2026];
+  const w = r.work, yrs = [2010,2014,2018,2022,2026];
   let h = '<div class="axis"></div>';
   if (w.first_rise) { const a = pos(w.first_rise), b = pos(w.reached_90pct) + 100/12/(T1-T0); h += `<div class="work" style="left:${a}%;width:${Math.max(b-a,0.6)}%" title="work recorded"></div>`; }
-  for (const c of r.caps) if (c.d >= "2014") h += `<div class="cap${(r.before && c.d === r.before.d) || c.d === r.after.d ? " pick" : ""}" style="left:${pos(c.d)}%" title="${esc(day(c.d))}"></div>`;
+  for (const c of r.caps) if (c.d >= "2010") h += `<div class="cap${(r.before && c.d === r.before.d) || c.d === r.after.d ? " pick" : ""}" style="left:${pos(c.d)}%" title="${esc(day(c.d))}"></div>`;
   for (const y of yrs) h += `<div class="yr" style="left:${pos(y + "-01")}%">${y}</div>`;
   return `<div class="tl" role="img" aria-label="Work recorded and sharp image dates">${h}</div>`;
 }

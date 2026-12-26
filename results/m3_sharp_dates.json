@@ -1,0 +1,4743 @@
+[
+ {
+  "road_name": "L039-T01 To Dargahpur (VR39)",
+  "block": "Bacchwara",
+  "sanctioned_km": 1.23,
+  "sanction_year": "2017-2018",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2020-08",
+   "reached_90pct": "2020-08",
+   "km_before": 0.0,
+   "km_after": 0.73
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 85.909469,
+    "lat": 25.543626
+   },
+   {
+    "at": 0.5,
+    "lon": 85.909327,
+    "lat": 25.545353
+   },
+   {
+    "at": 0.75,
+    "lon": 85.907809,
+    "lat": 25.547023
+   }
+  ],
+  "captures": [
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2010-02-01",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "119",
+    "release_date": "2020-10-14",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2020-03-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "17632",
+    "release_date": "2023-08-10",
+    "date": "2021-02-23",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "34007",
+    "release_date": "2025-02-27",
+    "date": "2022-11-27",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-05-05",
+    "sensor": "LG02",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "T-04 - CHAMATA KURMITOLA",
+  "block": "Bacchwara",
+  "sanctioned_km": 1.642,
+  "sanction_year": "2008-2009",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2018-02",
+   "reached_90pct": "2018-03",
+   "km_before": 0.344,
+   "km_after": 1.642
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 85.781634,
+    "lat": 25.562525
+   },
+   {
+    "at": 0.5,
+    "lon": 85.783118,
+    "lat": 25.565212
+   },
+   {
+    "at": 0.75,
+    "lon": 85.78315,
+    "lat": 25.568402
+   }
+  ],
+  "captures": [
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2010-04-05",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "119",
+    "release_date": "2020-10-14",
+    "date": "2018-02-16",
+    "sensor": "WV03",
+    "res_m": 0.31,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2019-03-30",
+    "sensor": "WV03",
+    "res_m": 0.31,
+    "product": "Vivid"
+   },
+   {
+    "release": "17632",
+    "release_date": "2023-08-10",
+    "date": "2020-11-06",
+    "sensor": "WV03",
+    "res_m": 0.31,
+    "product": "Vivid"
+   },
+   {
+    "release": "52304",
+    "release_date": "2025-09-04",
+    "date": "2022-11-27",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-10-10",
+    "sensor": "WV03",
+    "res_m": 0.31,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "X Road - Chan Barkhut C. Ghat",
+  "block": "Bacchwara",
+  "sanctioned_km": 4.845,
+  "sanction_year": "2008-2009",
+  "work": {
+   "layer": "surface",
+   "done_by": "2017-01",
+   "km_before": 4.7,
+   "km_after": 4.7
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 85.754798,
+    "lat": 25.555418
+   },
+   {
+    "at": 0.5,
+    "lon": 85.762923,
+    "lat": 25.563582
+   },
+   {
+    "at": 0.75,
+    "lon": 85.768789,
+    "lat": 25.572743
+   }
+  ],
+  "captures": [
+   {
+    "release": "2168",
+    "release_date": "2018-09-06",
+    "date": "2010-04-05",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "11351",
+    "release_date": "2019-10-09",
+    "date": "2018-02-16",
+    "sensor": "WV03",
+    "res_m": 0.31,
+    "product": "Vivid"
+   },
+   {
+    "release": "47471",
+    "release_date": "2022-09-21",
+    "date": "2019-03-30",
+    "sensor": "WV03",
+    "res_m": 0.31,
+    "product": "Vivid"
+   },
+   {
+    "release": "52304",
+    "release_date": "2025-09-04",
+    "date": "2022-11-27",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-10-10",
+    "sensor": "WV03",
+    "res_m": 0.31,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "L027-TAJPUR TO SAHPUR (VR6)",
+  "block": "Baliya",
+  "sanctioned_km": 3.375,
+  "sanction_year": "2013-2014",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2017-03",
+   "reached_90pct": "2017-03",
+   "km_before": 0.33,
+   "km_after": 3.375
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.328675,
+    "lat": 25.356084
+   },
+   {
+    "at": 0.5,
+    "lon": 86.33567,
+    "lat": 25.352063
+   },
+   {
+    "at": 0.75,
+    "lon": 86.343188,
+    "lat": 25.352869
+   }
+  ],
+  "captures": [
+   {
+    "release": "6984",
+    "release_date": "2016-09-14"
+   },
+   {
+    "release": "10",
+    "release_date": "2014-02-20",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": " "
+   },
+   {
+    "release": "7072",
+    "release_date": "2018-03-28",
+    "date": "2011-03-06",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid - India"
+   },
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2017-11-12",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "119",
+    "release_date": "2020-10-14",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2020-05-11",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "10321",
+    "release_date": "2022-03-16",
+    "date": "2020-10-26",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "52304",
+    "release_date": "2025-09-04",
+    "date": "2022-03-08",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-11-15",
+    "sensor": "LG03",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "L030 - TO1 TO MAJHANPUR (VR10)",
+  "block": "Baliya",
+  "sanctioned_km": 1.551,
+  "sanction_year": "2013-2014",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2017-11",
+   "reached_90pct": "2017-11",
+   "km_before": 0.24,
+   "km_after": 0.86
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.252946,
+    "lat": 25.41888
+   },
+   {
+    "at": 0.5,
+    "lon": 86.252392,
+    "lat": 25.415562
+   },
+   {
+    "at": 0.75,
+    "lon": 86.252526,
+    "lat": 25.412628
+   }
+  ],
+  "captures": [
+   {
+    "release": "7072",
+    "release_date": "2018-03-28",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid - India"
+   },
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2017-11-12",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "10321",
+    "release_date": "2022-03-16",
+    "date": "2020-10-26",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "52304",
+    "release_date": "2025-09-04",
+    "date": "2022-03-08",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-11-09",
+    "sensor": "LG05",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "T-O2  - SAIDPUR",
+  "block": "Baliya",
+  "sanctioned_km": 9.83,
+  "sanction_year": "2008-2009",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2017-06",
+   "reached_90pct": "2017-08",
+   "km_before": 0.0,
+   "km_after": 9.263
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.293162,
+    "lat": 25.369377
+   },
+   {
+    "at": 0.5,
+    "lon": 86.310578,
+    "lat": 25.378593
+   },
+   {
+    "at": 0.75,
+    "lon": 86.319285,
+    "lat": 25.3641
+   }
+  ],
+  "captures": [
+   {
+    "release": "10",
+    "release_date": "2014-02-20",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": " "
+   },
+   {
+    "release": "7072",
+    "release_date": "2018-03-28",
+    "date": "2011-03-06",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid - India"
+   },
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2017-11-12",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "119",
+    "release_date": "2020-10-14",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2020-05-11",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "10321",
+    "release_date": "2022-03-16",
+    "date": "2020-10-26",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "52304",
+    "release_date": "2025-09-04",
+    "date": "2022-03-08",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-10-21",
+    "sensor": "LG02",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "T01 NH - SABAURA",
+  "block": "Barauni",
+  "sanctioned_km": 4.68,
+  "sanction_year": "2012-2013",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2017-07",
+   "reached_90pct": "2017-11",
+   "km_before": 0.0,
+   "km_after": 2.5
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.052594,
+    "lat": 25.418204
+   },
+   {
+    "at": 0.5,
+    "lon": 86.059538,
+    "lat": 25.419535
+   },
+   {
+    "at": 0.75,
+    "lon": 86.066516,
+    "lat": 25.420651
+   }
+  ],
+  "captures": [
+   {
+    "release": "6984",
+    "release_date": "2016-09-14"
+   },
+   {
+    "release": "10",
+    "release_date": "2014-02-20",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": " "
+   },
+   {
+    "release": "2168",
+    "release_date": "2018-09-06",
+    "date": "2017-01-15",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Metro"
+   },
+   {
+    "release": "11351",
+    "release_date": "2019-10-09",
+    "date": "2017-04-09",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Metro"
+   },
+   {
+    "release": "4756",
+    "release_date": "2019-12-12",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Metro"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2020-04-19",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Metro"
+   },
+   {
+    "release": "47471",
+    "release_date": "2022-09-21",
+    "date": "2021-02-23",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "57965",
+    "release_date": "2023-02-23",
+    "date": "2022-10-29",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "20337",
+    "release_date": "2024-09-19",
+    "date": "2023-05-19",
+    "sensor": "WV03",
+    "res_m": 0.31,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2024-12-02",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid Advanced"
+   }
+  ]
+ },
+ {
+  "road_name": "MRL01-T01 TO BANBADA (TRACK5)",
+  "block": "Begusarai",
+  "sanctioned_km": 5.49,
+  "sanction_year": "2019-2020",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2021-04",
+   "reached_90pct": "2021-05",
+   "km_before": 0.0,
+   "km_after": 4.5
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.205344,
+    "lat": 25.483382
+   },
+   {
+    "at": 0.5,
+    "lon": 86.21072,
+    "lat": 25.476565
+   },
+   {
+    "at": 0.75,
+    "lon": 86.217922,
+    "lat": 25.466852
+   }
+  ],
+  "captures": [
+   {
+    "release": "7072",
+    "release_date": "2018-03-28",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid - India"
+   },
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2017-11-12",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "119",
+    "release_date": "2020-10-14",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2020-04-19",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "47471",
+    "release_date": "2022-09-21",
+    "date": "2021-11-02",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "57965",
+    "release_date": "2023-02-23",
+    "date": "2022-03-08",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "20337",
+    "release_date": "2024-09-19",
+    "date": "2023-05-19",
+    "sensor": "WV03",
+    "res_m": 0.31,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2024-10-22",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid Advanced"
+   }
+  ]
+ },
+ {
+  "road_name": "MRL02-BHAGWANPUR TO NEEMA (ODR2)",
+  "block": "Begusarai",
+  "sanctioned_km": 13.05,
+  "sanction_year": "2019-2020",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2021-04",
+   "reached_90pct": "2021-07",
+   "km_before": 0.0,
+   "km_after": 7.5
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.216893,
+    "lat": 25.42794
+   },
+   {
+    "at": 0.5,
+    "lon": 86.232815,
+    "lat": 25.445906
+   },
+   {
+    "at": 0.75,
+    "lon": 86.224951,
+    "lat": 25.469799
+   }
+  ],
+  "captures": [
+   {
+    "release": "7072",
+    "release_date": "2018-03-28",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid - India"
+   },
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2017-11-12",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "10321",
+    "release_date": "2022-03-16",
+    "date": "2020-10-26",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "64776",
+    "release_date": "2023-08-31",
+    "date": "2022-03-08",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "52304",
+    "release_date": "2025-09-04",
+    "date": "2023-05-19",
+    "sensor": "WV03",
+    "res_m": 0.31,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-11-09",
+    "sensor": "LG05",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "T09-T03 NH-31 TO AJHOUR MAHTO TOLA (ODR5)",
+  "block": "Begusarai",
+  "sanctioned_km": 13.93,
+  "sanction_year": "2022-2023",
+  "work": {
+   "layer": "completed",
+   "first_rise": "2024-09",
+   "reached_90pct": "2024-09",
+   "km_before": 0.0,
+   "km_after": 10.0
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.183281,
+    "lat": 25.499482
+   },
+   {
+    "at": 0.5,
+    "lon": 86.172354,
+    "lat": 25.472028
+   },
+   {
+    "at": 0.75,
+    "lon": 86.165056,
+    "lat": 25.442688
+   }
+  ],
+  "captures": [
+   {
+    "release": "6984",
+    "release_date": "2016-09-14",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "India"
+   },
+   {
+    "release": "2168",
+    "release_date": "2018-09-06",
+    "date": "2017-01-15",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Metro"
+   },
+   {
+    "release": "11351",
+    "release_date": "2019-10-09",
+    "date": "2017-11-12",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Metro"
+   },
+   {
+    "release": "4756",
+    "release_date": "2019-12-12",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Metro"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2020-04-19",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Metro"
+   },
+   {
+    "release": "47471",
+    "release_date": "2022-09-21",
+    "date": "2021-11-02",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "57965",
+    "release_date": "2023-02-23",
+    "date": "2022-10-29",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "20337",
+    "release_date": "2024-09-19",
+    "date": "2023-05-19",
+    "sensor": "WV03",
+    "res_m": 0.31,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2024-12-02",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid Advanced"
+   }
+  ]
+ },
+ {
+  "road_name": "JAGDISHPUR - BUCHAULI",
+  "block": "Bhagwanpur",
+  "sanctioned_km": 1.871,
+  "sanction_year": "2008-2009",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2020-03",
+   "reached_90pct": "2021-02",
+   "km_before": 0.0,
+   "km_after": 1.871
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.027942,
+    "lat": 25.573773
+   },
+   {
+    "at": 0.5,
+    "lon": 86.023691,
+    "lat": 25.575417
+   },
+   {
+    "at": 0.75,
+    "lon": 86.019871,
+    "lat": 25.57806
+   }
+  ],
+  "captures": [
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "119",
+    "release_date": "2020-10-14",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2020-03-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "34007",
+    "release_date": "2025-02-27",
+    "date": "2021-02-23",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "52304",
+    "release_date": "2025-09-04",
+    "date": "2025-04-06",
+    "sensor": "LG03",
+    "res_m": 0.34,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-06-06",
+    "sensor": "LG02",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "L027-L026 to Katharia (VR27)",
+  "block": "Bhagwanpur",
+  "sanctioned_km": 2.153,
+  "sanction_year": "2013-2014",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2018-03",
+   "reached_90pct": "2018-03",
+   "km_before": 0.0,
+   "km_after": 2.153
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 85.998814,
+    "lat": 25.525535
+   },
+   {
+    "at": 0.5,
+    "lon": 85.993422,
+    "lat": 25.52602
+   },
+   {
+    "at": 0.75,
+    "lon": 85.98808,
+    "lat": 25.527017
+   }
+  ],
+  "captures": [
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2010-02-01",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "119",
+    "release_date": "2020-10-14",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2020-03-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "47471",
+    "release_date": "2022-09-21",
+    "date": "2021-02-23",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "57965",
+    "release_date": "2023-02-23",
+    "date": "2022-10-29",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "20337",
+    "release_date": "2024-09-19",
+    "date": "2023-05-19",
+    "sensor": "WV03",
+    "res_m": 0.31,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2024-09-22",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid Advanced"
+   }
+  ]
+ },
+ {
+  "road_name": "L030-T02 to Raghunandanpur (VR30)",
+  "block": "Bhagwanpur",
+  "sanctioned_km": 1.356,
+  "sanction_year": "2013-2014",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2019-02",
+   "reached_90pct": "2019-02",
+   "km_before": 0.3,
+   "km_after": 1.0
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 85.943268,
+    "lat": 25.517815
+   },
+   {
+    "at": 0.5,
+    "lon": 85.941251,
+    "lat": 25.519035
+   },
+   {
+    "at": 0.75,
+    "lon": 85.939003,
+    "lat": 25.519333
+   }
+  ],
+  "captures": [
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2010-02-01",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "119",
+    "release_date": "2020-10-14",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2020-03-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "47471",
+    "release_date": "2022-09-21",
+    "date": "2021-02-23",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "57965",
+    "release_date": "2023-02-23",
+    "date": "2022-10-29",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "20337",
+    "release_date": "2024-09-19",
+    "date": "2023-05-19",
+    "sensor": "WV03",
+    "res_m": 0.31,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2024-09-22",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid Advanced"
+   }
+  ]
+ },
+ {
+  "road_name": "L031-L029 To Dadpur (VR31)",
+  "block": "Bhagwanpur",
+  "sanctioned_km": 1.947,
+  "sanction_year": "2013-2014",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2017-06",
+   "reached_90pct": "2017-12",
+   "km_before": 0.45,
+   "km_after": 1.947
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 85.934882,
+    "lat": 25.534036
+   },
+   {
+    "at": 0.5,
+    "lon": 85.937822,
+    "lat": 25.535831
+   },
+   {
+    "at": 0.75,
+    "lon": 85.936963,
+    "lat": 25.538689
+   }
+  ],
+  "captures": [
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2010-02-01",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "119",
+    "release_date": "2020-10-14",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2020-03-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "17632",
+    "release_date": "2023-08-10",
+    "date": "2021-02-23",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "64776",
+    "release_date": "2023-08-31",
+    "date": "2022-11-27",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "34007",
+    "release_date": "2025-02-27",
+    "date": "2023-05-19",
+    "sensor": "WV03",
+    "res_m": 0.31,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-04-16",
+    "sensor": "LG02",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "L032-T02 To Mahespur (VR32)",
+  "block": "Bhagwanpur",
+  "sanctioned_km": 4.95,
+  "sanction_year": "2013-2014",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2017-03",
+   "reached_90pct": "2017-12",
+   "km_before": 1.3,
+   "km_after": 4.95
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 85.947292,
+    "lat": 25.529585
+   },
+   {
+    "at": 0.5,
+    "lon": 85.975908,
+    "lat": 25.526778
+   },
+   {
+    "at": 0.75,
+    "lon": 85.985108,
+    "lat": 25.544188
+   }
+  ],
+  "captures": [
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2010-02-01",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "119",
+    "release_date": "2020-10-14",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2020-03-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "47471",
+    "release_date": "2022-09-21",
+    "date": "2021-02-23",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "57965",
+    "release_date": "2023-02-23",
+    "date": "2022-10-29",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "20337",
+    "release_date": "2024-09-19",
+    "date": "2023-05-19",
+    "sensor": "WV03",
+    "res_m": 0.31,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2024-09-22",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid Advanced"
+   }
+  ]
+ },
+ {
+  "road_name": "L039-T02 To Tajpur (VR39)",
+  "block": "Bhagwanpur",
+  "sanctioned_km": 0.517,
+  "sanction_year": "2016-2017",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2019-02",
+   "reached_90pct": "2019-02",
+   "km_before": 0.0,
+   "km_after": 0.517
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.014112,
+    "lat": 25.578846
+   },
+   {
+    "at": 0.5,
+    "lon": 86.012817,
+    "lat": 25.578859
+   },
+   {
+    "at": 0.75,
+    "lon": 86.011534,
+    "lat": 25.579024
+   }
+  ],
+  "captures": [
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "119",
+    "release_date": "2020-10-14",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2020-03-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "34007",
+    "release_date": "2025-02-27",
+    "date": "2021-02-23",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "52304",
+    "release_date": "2025-09-04",
+    "date": "2025-04-06",
+    "sensor": "LG03",
+    "res_m": 0.34,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-06-06",
+    "sensor": "LG02",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "MRL16-BHAGWANPUR CHOWK TO LAHARPUR TAK",
+  "block": "Bhagwanpur",
+  "sanctioned_km": 5.07,
+  "sanction_year": "2022-2023",
+  "work": {
+   "layer": "completed",
+   "first_rise": "2024-10",
+   "reached_90pct": "2025-01",
+   "km_before": 0.0,
+   "km_after": 3.506
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.014466,
+    "lat": 25.539578
+   },
+   {
+    "at": 0.5,
+    "lon": 86.021201,
+    "lat": 25.552495
+   },
+   {
+    "at": 0.75,
+    "lon": 86.027932,
+    "lat": 25.563911
+   }
+  ],
+  "captures": [
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "119",
+    "release_date": "2020-10-14",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2020-03-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "34007",
+    "release_date": "2025-02-27",
+    "date": "2021-02-23",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "52304",
+    "release_date": "2025-09-04",
+    "date": "2025-04-06",
+    "sensor": "LG03",
+    "res_m": 0.34,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-06-06",
+    "sensor": "LG02",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "L043-SAKARBASA SRIPUR ROAD TO BHITIARAHI (VR)",
+  "block": "Cheriabariarpur",
+  "sanctioned_km": 1.222,
+  "sanction_year": "2016-2017",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2019-03",
+   "reached_90pct": "2019-03",
+   "km_before": 0.0,
+   "km_after": 1.2
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.076108,
+    "lat": 25.62946
+   },
+   {
+    "at": 0.5,
+    "lon": 86.076969,
+    "lat": 25.631896
+   },
+   {
+    "at": 0.75,
+    "lon": 86.077909,
+    "lat": 25.634185
+   }
+  ],
+  "captures": [
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "34007",
+    "release_date": "2025-02-27",
+    "date": "2021-02-23",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "52304",
+    "release_date": "2025-09-04",
+    "date": "2025-04-06",
+    "sensor": "LG03",
+    "res_m": 0.34,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-10-15",
+    "sensor": "LG02",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "BAKHARI-BALLIA ROAD - SUGHRAN",
+  "block": "Dandari",
+  "sanctioned_km": 5.415,
+  "sanction_year": "2012-2013",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2017-02",
+   "reached_90pct": "2018-03",
+   "km_before": 1.4,
+   "km_after": 5.285
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.285388,
+    "lat": 25.484642
+   },
+   {
+    "at": 0.5,
+    "lon": 86.272625,
+    "lat": 25.487663
+   },
+   {
+    "at": 0.75,
+    "lon": 86.259559,
+    "lat": 25.49089
+   }
+  ],
+  "captures": [
+   {
+    "release": "7072",
+    "release_date": "2018-03-28",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid - India"
+   },
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2017-11-12",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "10321",
+    "release_date": "2022-03-16",
+    "date": "2020-10-26",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "52304",
+    "release_date": "2025-09-04",
+    "date": "2022-03-08",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-10-21",
+    "sensor": "LG02",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "L029-Hardia Mahipa tol pubari tol to Mahipa tol (VR10)",
+  "block": "Dandari",
+  "sanctioned_km": 1.742,
+  "sanction_year": "2013-2014",
+  "work": {
+   "layer": "surface",
+   "done_by": "2017-01",
+   "km_before": 1.742,
+   "km_after": 1.742
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.336349,
+    "lat": 25.47906
+   },
+   {
+    "at": 0.5,
+    "lon": 86.338149,
+    "lat": 25.482425
+   },
+   {
+    "at": 0.75,
+    "lon": 86.341081,
+    "lat": 25.484416
+   }
+  ],
+  "captures": [
+   {
+    "release": "10",
+    "release_date": "2014-02-20",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": " "
+   },
+   {
+    "release": "7072",
+    "release_date": "2018-03-28",
+    "date": "2011-03-06",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid - India"
+   },
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2017-11-12",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "10321",
+    "release_date": "2022-03-16",
+    "date": "2020-10-26",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "52304",
+    "release_date": "2025-09-04",
+    "date": "2022-03-08",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-11-15",
+    "sensor": "LG03",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "L030-L027 TO YADAV TOLA (VR13)",
+  "block": "Dandari",
+  "sanctioned_km": 0.885,
+  "sanction_year": "2013-2014",
+  "work": {
+   "layer": "surface",
+   "done_by": "2017-01",
+   "km_before": 0.885,
+   "km_after": 0.885
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.242268,
+    "lat": 25.501883
+   },
+   {
+    "at": 0.5,
+    "lon": 86.242079,
+    "lat": 25.499718
+   },
+   {
+    "at": 0.75,
+    "lon": 86.241674,
+    "lat": 25.497553
+   }
+  ],
+  "captures": [
+   {
+    "release": "7072",
+    "release_date": "2018-03-28",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid - India"
+   },
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2017-11-12",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "10321",
+    "release_date": "2022-03-16",
+    "date": "2020-10-26",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "52304",
+    "release_date": "2025-09-04",
+    "date": "2022-03-08",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-11-09",
+    "sensor": "LG05",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "L031-T01 TO MENHA TAKURBADI (VR14)",
+  "block": "Dandari",
+  "sanctioned_km": 1.892,
+  "sanction_year": "2013-2014",
+  "work": {
+   "layer": "surface",
+   "done_by": "2017-01",
+   "km_before": 1.892,
+   "km_after": 1.892
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.268304,
+    "lat": 25.515255
+   },
+   {
+    "at": 0.5,
+    "lon": 86.269271,
+    "lat": 25.519792
+   },
+   {
+    "at": 0.75,
+    "lon": 86.265372,
+    "lat": 25.521195
+   }
+  ],
+  "captures": [
+   {
+    "release": "7072",
+    "release_date": "2018-03-28",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid - India"
+   },
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2017-11-12",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "10321",
+    "release_date": "2022-03-16",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "52304",
+    "release_date": "2025-09-04",
+    "date": "2022-03-08",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-10-21",
+    "sensor": "LG02",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "L032-T03 TO BISANPUR PURBARI TOL (VR15)",
+  "block": "Dandari",
+  "sanctioned_km": 1.823,
+  "sanction_year": "2013-2014",
+  "work": {
+   "layer": "surface",
+   "done_by": "2017-01",
+   "km_before": 1.823,
+   "km_after": 1.823
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.322564,
+    "lat": 25.486888
+   },
+   {
+    "at": 0.5,
+    "lon": 86.322156,
+    "lat": 25.490647
+   },
+   {
+    "at": 0.75,
+    "lon": 86.32095,
+    "lat": 25.493684
+   }
+  ],
+  "captures": [
+   {
+    "release": "10",
+    "release_date": "2014-02-20",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": " "
+   },
+   {
+    "release": "7072",
+    "release_date": "2018-03-28",
+    "date": "2011-03-06",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid - India"
+   },
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2017-11-12",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "10321",
+    "release_date": "2022-03-16",
+    "date": "2020-10-26",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "52304",
+    "release_date": "2025-09-04",
+    "date": "2022-03-08",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-10-21",
+    "sensor": "LG02",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "L033-L028 TO RAM TOLA (VR16)",
+  "block": "Dandari",
+  "sanctioned_km": 1.235,
+  "sanction_year": "2013-2014",
+  "work": {
+   "layer": "surface",
+   "done_by": "2017-01",
+   "km_before": 1.235,
+   "km_after": 1.235
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.313328,
+    "lat": 25.463228
+   },
+   {
+    "at": 0.5,
+    "lon": 86.312148,
+    "lat": 25.460862
+   },
+   {
+    "at": 0.75,
+    "lon": 86.31198,
+    "lat": 25.458036
+   }
+  ],
+  "captures": [
+   {
+    "release": "10",
+    "release_date": "2014-02-20",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": " "
+   },
+   {
+    "release": "7072",
+    "release_date": "2018-03-28",
+    "date": "2011-03-06",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid - India"
+   },
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2017-11-12",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "10321",
+    "release_date": "2022-03-16",
+    "date": "2020-10-26",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "52304",
+    "release_date": "2025-09-04",
+    "date": "2022-03-08",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-10-21",
+    "sensor": "LG02",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "L026-T02 TO BHUIDHARA MUSHARI TOL (VR7)",
+  "block": "Garhpura",
+  "sanctioned_km": 3.037,
+  "sanction_year": "2013-2014",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2017-02",
+   "reached_90pct": "2017-02",
+   "km_before": 0.437,
+   "km_after": 3.037
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.185757,
+    "lat": 25.610189
+   },
+   {
+    "at": 0.5,
+    "lon": 86.191399,
+    "lat": 25.60705
+   },
+   {
+    "at": 0.75,
+    "lon": 86.190304,
+    "lat": 25.599233
+   }
+  ],
+  "captures": [
+   {
+    "release": "7072",
+    "release_date": "2018-03-28",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid - India"
+   },
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2017-11-12",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "119",
+    "release_date": "2020-10-14",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "10321",
+    "release_date": "2022-03-16",
+    "date": "2020-03-21",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "52304",
+    "release_date": "2025-09-04",
+    "date": "2022-03-08",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-10-19",
+    "sensor": "LG05",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "MRL01-RAJAUR POKHAR TO KUWARTOLI VIA KARIAWAN",
+  "block": "Garhpura",
+  "sanctioned_km": 3.485,
+  "sanction_year": "2019-2020",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2021-01",
+   "reached_90pct": "2021-01",
+   "km_before": 0.0,
+   "km_after": 1.1
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.198214,
+    "lat": 25.627267
+   },
+   {
+    "at": 0.5,
+    "lon": 86.192275,
+    "lat": 25.623123
+   },
+   {
+    "at": 0.75,
+    "lon": 86.185564,
+    "lat": 25.622928
+   }
+  ],
+  "captures": [
+   {
+    "release": "7072",
+    "release_date": "2018-03-28",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid - India"
+   },
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2017-11-12",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "119",
+    "release_date": "2020-10-14",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "10321",
+    "release_date": "2022-03-16",
+    "date": "2020-03-21",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "52304",
+    "release_date": "2025-09-04",
+    "date": "2022-03-08",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-10-19",
+    "sensor": "LG05",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "L029 - T02 TO MOHAN PUR (VR8)",
+  "block": "Khodwantpur",
+  "sanctioned_km": 1.315,
+  "sanction_year": "2013-2014",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2017-02",
+   "reached_90pct": "2020-08",
+   "km_before": 0.0,
+   "km_after": 1.115
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.031282,
+    "lat": 25.71019
+   },
+   {
+    "at": 0.5,
+    "lon": 86.031835,
+    "lat": 25.712526
+   },
+   {
+    "at": 0.75,
+    "lon": 86.030409,
+    "lat": 25.713403
+   }
+  ],
+  "captures": [
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "17632",
+    "release_date": "2023-08-10",
+    "date": "2021-02-23",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "34007",
+    "release_date": "2025-02-27",
+    "date": "2023-03-23",
+    "sensor": "WV03",
+    "res_m": 0.31,
+    "product": "Vivid"
+   },
+   {
+    "release": "52304",
+    "release_date": "2025-09-04",
+    "date": "2025-04-06",
+    "sensor": "LG03",
+    "res_m": 0.34,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-06-06",
+    "sensor": "LG02",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "L031-T02 TO MALMALA MEGHAUL SCHOOL TOLA (VR10)",
+  "block": "Khodwantpur",
+  "sanctioned_km": 2.954,
+  "sanction_year": "2013-2014",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2017-02",
+   "reached_90pct": "2017-02",
+   "km_before": 1.2,
+   "km_after": 2.954
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.033613,
+    "lat": 25.660039
+   },
+   {
+    "at": 0.5,
+    "lon": 86.040838,
+    "lat": 25.659208
+   },
+   {
+    "at": 0.75,
+    "lon": 86.045893,
+    "lat": 25.656464
+   }
+  ],
+  "captures": [
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "34007",
+    "release_date": "2025-02-27",
+    "date": "2021-02-23",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "52304",
+    "release_date": "2025-09-04",
+    "date": "2025-04-06",
+    "sensor": "LG03",
+    "res_m": 0.34,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-06-06",
+    "sensor": "LG02",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "L033-BARIARPUR MASURAJ ROAD TO PUBARI TOL (VR15)",
+  "block": "Khodwantpur",
+  "sanctioned_km": 1.75,
+  "sanction_year": "2016-2017",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2020-08",
+   "reached_90pct": "2020-08",
+   "km_before": 0.0,
+   "km_after": 0.7
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.040316,
+    "lat": 25.685269
+   },
+   {
+    "at": 0.5,
+    "lon": 86.043843,
+    "lat": 25.684125
+   },
+   {
+    "at": 0.75,
+    "lon": 86.047483,
+    "lat": 25.684253
+   }
+  ],
+  "captures": [
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "17632",
+    "release_date": "2023-08-10",
+    "date": "2021-02-23",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "34007",
+    "release_date": "2025-02-27",
+    "date": "2023-03-23",
+    "sensor": "WV03",
+    "res_m": 0.31,
+    "product": "Vivid"
+   },
+   {
+    "release": "52304",
+    "release_date": "2025-09-04",
+    "date": "2025-04-06",
+    "sensor": "LG03",
+    "res_m": 0.34,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-06-06",
+    "sensor": "LG02",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "MRL01-T02 TO DAULAT PUR KOTHI (VR9) Chowk Salauna to Jana",
+  "block": "Khodwantpur",
+  "sanctioned_km": 5.02,
+  "sanction_year": "2019-2020",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2021-01",
+   "reached_90pct": "2021-03",
+   "km_before": 0.0,
+   "km_after": 1.8
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.073788,
+    "lat": 25.694062
+   },
+   {
+    "at": 0.5,
+    "lon": 86.059347,
+    "lat": 25.698
+   },
+   {
+    "at": 0.75,
+    "lon": 86.04478,
+    "lat": 25.698085
+   }
+  ],
+  "captures": [
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "17632",
+    "release_date": "2023-08-10",
+    "date": "2021-02-23",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "34007",
+    "release_date": "2025-02-27",
+    "date": "2023-03-23",
+    "sensor": "WV03",
+    "res_m": 0.31,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-04-06",
+    "sensor": "LG03",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "L027-Agapur T01 to Navtol (VR27)",
+  "block": "Mansurchak",
+  "sanctioned_km": 1.72,
+  "sanction_year": "2016-2017",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2019-02",
+   "reached_90pct": "2019-03",
+   "km_before": 0.0,
+   "km_after": 1.72
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 85.960444,
+    "lat": 25.60607
+   },
+   {
+    "at": 0.5,
+    "lon": 85.955746,
+    "lat": 25.608045
+   },
+   {
+    "at": 0.75,
+    "lon": 85.950976,
+    "lat": 25.609665
+   }
+  ],
+  "captures": [
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2010-02-01",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "17632",
+    "release_date": "2023-08-10",
+    "date": "2021-02-23",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "34007",
+    "release_date": "2025-02-27",
+    "date": "2022-11-27",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-04-16",
+    "sensor": "LG02",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "L039 - T01 Chabilapur to Barkurwa (VR39)",
+  "block": "Mansurchak",
+  "sanctioned_km": 2.699,
+  "sanction_year": "2012-2013",
+  "work": {
+   "layer": "surface",
+   "done_by": "2017-01",
+   "km_before": 2.699,
+   "km_after": 2.699
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 85.871079,
+    "lat": 25.640511
+   },
+   {
+    "at": 0.5,
+    "lon": 85.872539,
+    "lat": 25.645327
+   },
+   {
+    "at": 0.75,
+    "lon": 85.872752,
+    "lat": 25.640996
+   }
+  ],
+  "captures": [
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2010-02-01",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "10",
+    "release_date": "2014-02-20",
+    "date": "2010-04-05",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": " "
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "17632",
+    "release_date": "2023-08-10",
+    "date": "2021-02-23",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "34007",
+    "release_date": "2025-02-27",
+    "date": "2022-11-27",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-05-05",
+    "sensor": "LG02",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "PWD RD  - MOKARIR",
+  "block": "Mansurchak",
+  "sanctioned_km": 1.26,
+  "sanction_year": "2008-2009",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2017-03",
+   "reached_90pct": "2017-03",
+   "km_before": 0.0,
+   "km_after": 1.26
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 85.88724,
+    "lat": 25.639583
+   },
+   {
+    "at": 0.5,
+    "lon": 85.885191,
+    "lat": 25.637756
+   },
+   {
+    "at": 0.75,
+    "lon": 85.883347,
+    "lat": 25.635912
+   }
+  ],
+  "captures": [
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2010-02-01",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "17632",
+    "release_date": "2023-08-10",
+    "date": "2021-02-23",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "34007",
+    "release_date": "2025-02-27",
+    "date": "2022-11-27",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-05-05",
+    "sensor": "LG02",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "L026  - LAVERCHAK BHABHAN TOLA",
+  "block": "Matihani",
+  "sanctioned_km": 5.06,
+  "sanction_year": "2012-2013",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2018-03",
+   "reached_90pct": "2018-03",
+   "km_before": 1.2,
+   "km_after": 4.96
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.123932,
+    "lat": 25.379913
+   },
+   {
+    "at": 0.5,
+    "lon": 86.124461,
+    "lat": 25.371884
+   },
+   {
+    "at": 0.75,
+    "lon": 86.117386,
+    "lat": 25.372094
+   }
+  ],
+  "captures": [
+   {
+    "release": "6984",
+    "release_date": "2016-09-14",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "India"
+   },
+   {
+    "release": "2168",
+    "release_date": "2018-09-06",
+    "date": "2017-01-15",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Metro"
+   },
+   {
+    "release": "11351",
+    "release_date": "2019-10-09",
+    "date": "2017-04-09",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Metro"
+   },
+   {
+    "release": "4756",
+    "release_date": "2019-12-12",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Metro"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2020-04-19",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Metro"
+   },
+   {
+    "release": "47471",
+    "release_date": "2022-09-21",
+    "date": "2021-11-02",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "57965",
+    "release_date": "2023-02-23",
+    "date": "2022-10-29",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "20337",
+    "release_date": "2024-09-19",
+    "date": "2023-05-19",
+    "sensor": "WV03",
+    "res_m": 0.31,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2024-12-02",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid Advanced"
+   }
+  ]
+ },
+ {
+  "road_name": "L033 - Nakti Singh Tola",
+  "block": "Matihani",
+  "sanctioned_km": 2.13,
+  "sanction_year": "2012-2013",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2019-03",
+   "reached_90pct": "2019-03",
+   "km_before": 0.0,
+   "km_after": 2.1
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.056097,
+    "lat": 25.392283
+   },
+   {
+    "at": 0.5,
+    "lon": 86.060938,
+    "lat": 25.393113
+   },
+   {
+    "at": 0.75,
+    "lon": 86.065759,
+    "lat": 25.394313
+   }
+  ],
+  "captures": [
+   {
+    "release": "6984",
+    "release_date": "2016-09-14"
+   },
+   {
+    "release": "10",
+    "release_date": "2014-02-20",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": " "
+   },
+   {
+    "release": "2168",
+    "release_date": "2018-09-06",
+    "date": "2017-01-15",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Metro"
+   },
+   {
+    "release": "11351",
+    "release_date": "2019-10-09",
+    "date": "2017-04-09",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Metro"
+   },
+   {
+    "release": "4756",
+    "release_date": "2019-12-12",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Metro"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2020-04-19",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Metro"
+   },
+   {
+    "release": "47471",
+    "release_date": "2022-09-21",
+    "date": "2021-02-23",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "57965",
+    "release_date": "2023-02-23",
+    "date": "2022-10-29",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "20337",
+    "release_date": "2024-09-19",
+    "date": "2023-05-19",
+    "sensor": "WV03",
+    "res_m": 0.31,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2024-12-02",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid Advanced"
+   }
+  ]
+ },
+ {
+  "road_name": "L038-Jagatpura To Minapur Ramdiri-1 (TRACK18)",
+  "block": "Matihani",
+  "sanctioned_km": 1.223,
+  "sanction_year": "2016-2017",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2018-03",
+   "reached_90pct": "2018-03",
+   "km_before": 0.0,
+   "km_after": 1.223
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.058551,
+    "lat": 25.399448
+   },
+   {
+    "at": 0.5,
+    "lon": 86.061144,
+    "lat": 25.401693
+   },
+   {
+    "at": 0.75,
+    "lon": 86.064077,
+    "lat": 25.403252
+   }
+  ],
+  "captures": [
+   {
+    "release": "6984",
+    "release_date": "2016-09-14",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "India"
+   },
+   {
+    "release": "2168",
+    "release_date": "2018-09-06",
+    "date": "2017-01-15",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Metro"
+   },
+   {
+    "release": "11351",
+    "release_date": "2019-10-09",
+    "date": "2017-04-09",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Metro"
+   },
+   {
+    "release": "4756",
+    "release_date": "2019-12-12",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Metro"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2020-04-19",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Metro"
+   },
+   {
+    "release": "47471",
+    "release_date": "2022-09-21",
+    "date": "2021-02-23",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "57965",
+    "release_date": "2023-02-23",
+    "date": "2022-10-29",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "20337",
+    "release_date": "2024-09-19",
+    "date": "2023-05-19",
+    "sensor": "WV03",
+    "res_m": 0.31,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2024-12-02",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid Advanced"
+   }
+  ]
+ },
+ {
+  "road_name": "L040-Jagatpura To Purana Tola  Rachiyahi (TRACK20)",
+  "block": "Matihani",
+  "sanctioned_km": 1.674,
+  "sanction_year": "2016-2017",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2019-03",
+   "reached_90pct": "2019-03",
+   "km_before": 0.0,
+   "km_after": 1.59
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.049348,
+    "lat": 25.399572
+   },
+   {
+    "at": 0.5,
+    "lon": 86.045766,
+    "lat": 25.398591
+   },
+   {
+    "at": 0.75,
+    "lon": 86.042047,
+    "lat": 25.398365
+   }
+  ],
+  "captures": [
+   {
+    "release": "6984",
+    "release_date": "2016-09-14",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "India"
+   },
+   {
+    "release": "2168",
+    "release_date": "2018-09-06",
+    "date": "2017-01-15",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Metro"
+   },
+   {
+    "release": "11351",
+    "release_date": "2019-10-09",
+    "date": "2017-04-09",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Metro"
+   },
+   {
+    "release": "4756",
+    "release_date": "2019-12-12",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Metro"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2020-04-19",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Metro"
+   },
+   {
+    "release": "47471",
+    "release_date": "2022-09-21",
+    "date": "2021-02-23",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "57965",
+    "release_date": "2023-02-23",
+    "date": "2022-10-29",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "20337",
+    "release_date": "2024-09-19",
+    "date": "2023-05-19",
+    "sensor": "WV03",
+    "res_m": 0.31,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2024-12-02",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid Advanced"
+   }
+  ]
+ },
+ {
+  "road_name": "L041-L021 Dariyapur Dhala To Dariyapur Punarwas (TRACK21)",
+  "block": "Matihani",
+  "sanctioned_km": 0.967,
+  "sanction_year": "2013-2014",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2018-03",
+   "reached_90pct": "2018-03",
+   "km_before": 0.0,
+   "km_after": 0.8
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.231726,
+    "lat": 25.370778
+   },
+   {
+    "at": 0.5,
+    "lon": 86.229729,
+    "lat": 25.371109
+   },
+   {
+    "at": 0.75,
+    "lon": 86.227691,
+    "lat": 25.371231
+   }
+  ],
+  "captures": [
+   {
+    "release": "7072",
+    "release_date": "2018-03-28",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid - India"
+   },
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2017-11-12",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "10321",
+    "release_date": "2022-03-16",
+    "date": "2020-10-26",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "64776",
+    "release_date": "2023-08-31",
+    "date": "2022-03-08",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "52304",
+    "release_date": "2025-09-04",
+    "date": "2023-05-19",
+    "sensor": "WV03",
+    "res_m": 0.31,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-11-09",
+    "sensor": "LG05",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "PWD RD  - SIHMA BARARI BANDOO BASTI",
+  "block": "Matihani",
+  "sanctioned_km": 6.33,
+  "sanction_year": "2008-2009",
+  "work": {
+   "layer": "completed",
+   "first_rise": "2017-03",
+   "reached_90pct": "2017-03",
+   "km_before": 1.66,
+   "km_after": 5.219
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.187814,
+    "lat": 25.382001
+   },
+   {
+    "at": 0.5,
+    "lon": 86.174279,
+    "lat": 25.37451
+   },
+   {
+    "at": 0.75,
+    "lon": 86.16102,
+    "lat": 25.367677
+   }
+  ],
+  "captures": [
+   {
+    "release": "6984",
+    "release_date": "2016-09-14",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "India"
+   },
+   {
+    "release": "2168",
+    "release_date": "2018-09-06",
+    "date": "2017-01-15",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Metro"
+   },
+   {
+    "release": "11351",
+    "release_date": "2019-10-09",
+    "date": "2017-11-12",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Metro"
+   },
+   {
+    "release": "4756",
+    "release_date": "2019-12-12",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Metro"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2020-04-19",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Metro"
+   },
+   {
+    "release": "47471",
+    "release_date": "2022-09-21",
+    "date": "2021-11-02",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "57965",
+    "release_date": "2023-02-23",
+    "date": "2022-10-29",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "20337",
+    "release_date": "2024-09-19",
+    "date": "2023-05-19",
+    "sensor": "WV03",
+    "res_m": 0.31,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2024-12-02",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid Advanced"
+   }
+  ]
+ },
+ {
+  "road_name": "T01 - KASIMPUR",
+  "block": "Matihani",
+  "sanctioned_km": 7.76,
+  "sanction_year": "2012-2013",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2019-03",
+   "reached_90pct": "2019-03",
+   "km_before": 0.0,
+   "km_after": 6.0
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.226087,
+    "lat": 25.381193
+   },
+   {
+    "at": 0.5,
+    "lon": 86.234319,
+    "lat": 25.373794
+   },
+   {
+    "at": 0.75,
+    "lon": 86.241644,
+    "lat": 25.366535
+   }
+  ],
+  "captures": [
+   {
+    "release": "7072",
+    "release_date": "2018-03-28",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid - India"
+   },
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2017-11-12",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "10321",
+    "release_date": "2022-03-16",
+    "date": "2020-10-26",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "52304",
+    "release_date": "2025-09-04",
+    "date": "2022-03-08",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-11-09",
+    "sensor": "LG05",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "L022-T02 TO KARAITAR (VR5)",
+  "block": "Nawkothi",
+  "sanctioned_km": 0.975,
+  "sanction_year": "2016-2017",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2019-01",
+   "reached_90pct": "2019-03",
+   "km_before": 0.0,
+   "km_after": 0.7
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.245954,
+    "lat": 25.547521
+   },
+   {
+    "at": 0.5,
+    "lon": 86.243772,
+    "lat": 25.547839
+   },
+   {
+    "at": 0.75,
+    "lon": 86.243174,
+    "lat": 25.550187
+   }
+  ],
+  "captures": [
+   {
+    "release": "7072",
+    "release_date": "2018-03-28",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid - India"
+   },
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2017-11-12",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "20753",
+    "release_date": "2020-11-18",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "10321",
+    "release_date": "2022-03-16",
+    "date": "2020-03-21",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "52304",
+    "release_date": "2025-09-04",
+    "date": "2022-03-08",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-10-19",
+    "sensor": "LG05",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "T01-PASARA TO SAMSA (ODR1)",
+  "block": "Nawkothi",
+  "sanctioned_km": 14.95,
+  "sanction_year": "2022-2023",
+  "work": {
+   "layer": "completed",
+   "first_rise": "2025-03",
+   "reached_90pct": "2025-11",
+   "km_before": 0.0,
+   "km_after": 13.1
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.186092,
+    "lat": 25.527151
+   },
+   {
+    "at": 0.5,
+    "lon": 86.217622,
+    "lat": 25.517632
+   },
+   {
+    "at": 0.75,
+    "lon": 86.239249,
+    "lat": 25.53009
+   }
+  ],
+  "captures": [
+   {
+    "release": "7072",
+    "release_date": "2018-03-28",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid - India"
+   },
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2017-11-12",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "47471",
+    "release_date": "2022-09-21",
+    "date": "2021-11-02",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "57965",
+    "release_date": "2023-02-23",
+    "date": "2022-03-08",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "20337",
+    "release_date": "2024-09-19",
+    "date": "2023-05-19",
+    "sensor": "WV03",
+    "res_m": 0.31,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2024-10-22",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid Advanced"
+   }
+  ]
+ },
+ {
+  "road_name": "L021-NH TO RAHUA (ODR4)",
+  "block": "Sahebpur Kamal",
+  "sanctioned_km": 1.291,
+  "sanction_year": "2013-2014",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2017-02",
+   "reached_90pct": "2017-02",
+   "km_before": 0.5,
+   "km_after": 1.291
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.42757,
+    "lat": 25.459423
+   },
+   {
+    "at": 0.5,
+    "lon": 86.426421,
+    "lat": 25.457001
+   },
+   {
+    "at": 0.75,
+    "lon": 86.426286,
+    "lat": 25.454219
+   }
+  ],
+  "captures": [
+   {
+    "release": "10",
+    "release_date": "2014-02-20",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": " "
+   },
+   {
+    "release": "7072",
+    "release_date": "2018-03-28",
+    "date": "2011-03-06",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid - India"
+   },
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2017-11-12",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "119",
+    "release_date": "2020-10-14",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2020-03-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "10321",
+    "release_date": "2022-03-16",
+    "date": "2020-10-26",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "52304",
+    "release_date": "2025-09-04",
+    "date": "2022-03-08",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-11-15",
+    "sensor": "LG03",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "L024-PWD Road to Sabdalpur (VR24)",
+  "block": "Sahebpur Kamal",
+  "sanctioned_km": 0.964,
+  "sanction_year": "2013-2014",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2017-02",
+   "reached_90pct": "2017-11",
+   "km_before": 0.0,
+   "km_after": 0.72
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.442527,
+    "lat": 25.423207
+   },
+   {
+    "at": 0.5,
+    "lon": 86.440878,
+    "lat": 25.423396
+   },
+   {
+    "at": 0.75,
+    "lon": 86.439109,
+    "lat": 25.424126
+   }
+  ],
+  "captures": [
+   {
+    "release": "10",
+    "release_date": "2014-02-20",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": " "
+   },
+   {
+    "release": "7072",
+    "release_date": "2018-03-28",
+    "date": "2011-03-06",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid - India"
+   },
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2017-11-12",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "119",
+    "release_date": "2020-10-14",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2020-03-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "10321",
+    "release_date": "2022-03-16",
+    "date": "2020-10-26",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2022-03-08",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "L026-T02PWD Road to Mogalsarai (VR5)",
+  "block": "Sahebpur Kamal",
+  "sanctioned_km": 0.508,
+  "sanction_year": "2013-2014",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2017-03",
+   "reached_90pct": "2017-03",
+   "km_before": 0.2,
+   "km_after": 0.508
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.380225,
+    "lat": 25.404797
+   },
+   {
+    "at": 0.5,
+    "lon": 86.379862,
+    "lat": 25.403616
+   },
+   {
+    "at": 0.75,
+    "lon": 86.379542,
+    "lat": 25.402393
+   }
+  ],
+  "captures": [
+   {
+    "release": "10",
+    "release_date": "2014-02-20",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": " "
+   },
+   {
+    "release": "7072",
+    "release_date": "2018-03-28",
+    "date": "2011-03-06",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid - India"
+   },
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2017-11-12",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "119",
+    "release_date": "2020-10-14",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2020-05-11",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "10321",
+    "release_date": "2022-03-16",
+    "date": "2020-10-26",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "52304",
+    "release_date": "2025-09-04",
+    "date": "2022-03-08",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-11-15",
+    "sensor": "LG03",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "L030-PWD ROAD BAKHARI -KHAGARIYA TO RAJOURA WEST (VR14)",
+  "block": "Sahebpur Kamal",
+  "sanctioned_km": 1.447,
+  "sanction_year": "2013-2014",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2017-11",
+   "reached_90pct": "2017-11",
+   "km_before": 0.4,
+   "km_after": 1.077
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.400942,
+    "lat": 25.495782
+   },
+   {
+    "at": 0.5,
+    "lon": 86.405571,
+    "lat": 25.495478
+   },
+   {
+    "at": 0.75,
+    "lon": 86.41067,
+    "lat": 25.498718
+   }
+  ],
+  "captures": [
+   {
+    "release": "10",
+    "release_date": "2014-02-20",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": " "
+   },
+   {
+    "release": "7072",
+    "release_date": "2018-03-28",
+    "date": "2011-03-06",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid - India"
+   },
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2017-11-12",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "119",
+    "release_date": "2020-10-14",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2020-03-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "10321",
+    "release_date": "2022-03-16",
+    "date": "2020-10-26",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "52304",
+    "release_date": "2025-09-04",
+    "date": "2022-03-08",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-11-15",
+    "sensor": "LG03",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "L031-L030 to Govindpur (VR31)",
+  "block": "Sahebpur Kamal",
+  "sanctioned_km": 0.995,
+  "sanction_year": "2013-2014",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2017-03",
+   "reached_90pct": "2017-03",
+   "km_before": 0.4,
+   "km_after": 0.995
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.406099,
+    "lat": 25.493284
+   },
+   {
+    "at": 0.5,
+    "lon": 86.405132,
+    "lat": 25.491077
+   },
+   {
+    "at": 0.75,
+    "lon": 86.405082,
+    "lat": 25.488736
+   }
+  ],
+  "captures": [
+   {
+    "release": "10",
+    "release_date": "2014-02-20",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": " "
+   },
+   {
+    "release": "7072",
+    "release_date": "2018-03-28",
+    "date": "2011-03-06",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid - India"
+   },
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2017-11-12",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "119",
+    "release_date": "2020-10-14",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2020-03-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "10321",
+    "release_date": "2022-03-16",
+    "date": "2020-10-26",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "52304",
+    "release_date": "2025-09-04",
+    "date": "2022-03-08",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-11-15",
+    "sensor": "LG03",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "L039-L032 TO BAJRANG CHOWK (VR22)",
+  "block": "Sahebpur Kamal",
+  "sanctioned_km": 1.339,
+  "sanction_year": "2013-2014",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2017-11",
+   "reached_90pct": "2019-01",
+   "km_before": 0.0,
+   "km_after": 1.339
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.411343,
+    "lat": 25.483627
+   },
+   {
+    "at": 0.5,
+    "lon": 86.410797,
+    "lat": 25.480764
+   },
+   {
+    "at": 0.75,
+    "lon": 86.407616,
+    "lat": 25.482155
+   }
+  ],
+  "captures": [
+   {
+    "release": "10",
+    "release_date": "2014-02-20",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": " "
+   },
+   {
+    "release": "7072",
+    "release_date": "2018-03-28",
+    "date": "2011-03-06",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid - India"
+   },
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2017-11-12",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "119",
+    "release_date": "2020-10-14",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2020-03-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "10321",
+    "release_date": "2022-03-16",
+    "date": "2020-10-26",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "52304",
+    "release_date": "2025-09-04",
+    "date": "2022-03-08",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-11-15",
+    "sensor": "LG03",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "L040-PWD PATH TO HIRA TOL (VR23)",
+  "block": "Sahebpur Kamal",
+  "sanctioned_km": 0.569,
+  "sanction_year": "2013-2014",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2017-03",
+   "reached_90pct": "2017-11",
+   "km_before": 0.0,
+   "km_after": 0.3
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.443572,
+    "lat": 25.458761
+   },
+   {
+    "at": 0.5,
+    "lon": 86.444077,
+    "lat": 25.460559
+   },
+   {
+    "at": 0.75,
+    "lon": 86.444761,
+    "lat": 25.462245
+   }
+  ],
+  "captures": [
+   {
+    "release": "10",
+    "release_date": "2014-02-20",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": " "
+   },
+   {
+    "release": "7072",
+    "release_date": "2018-03-28",
+    "date": "2011-03-06",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid - India"
+   },
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2017-11-12",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "119",
+    "release_date": "2020-10-14",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2020-03-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "10321",
+    "release_date": "2022-03-16",
+    "date": "2020-10-26",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "17632",
+    "release_date": "2023-08-10",
+    "date": "2022-03-08",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "52304",
+    "release_date": "2025-09-04",
+    "date": "2022-12-11",
+    "sensor": "WV03",
+    "res_m": 0.31,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-12-04",
+    "sensor": "LG02",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "L041-L028 TO PUBARI TOLA (VR41)",
+  "block": "Sahebpur Kamal",
+  "sanctioned_km": 0.513,
+  "sanction_year": "2013-2014",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2017-02",
+   "reached_90pct": "2017-02",
+   "km_before": 0.21,
+   "km_after": 0.513
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.365476,
+    "lat": 25.412215
+   },
+   {
+    "at": 0.5,
+    "lon": 86.366794,
+    "lat": 25.412425
+   },
+   {
+    "at": 0.75,
+    "lon": 86.368082,
+    "lat": 25.412806
+   }
+  ],
+  "captures": [
+   {
+    "release": "10",
+    "release_date": "2014-02-20",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": " "
+   },
+   {
+    "release": "7072",
+    "release_date": "2018-03-28",
+    "date": "2011-03-06",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid - India"
+   },
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2017-11-12",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "119",
+    "release_date": "2020-10-14",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2020-05-11",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "10321",
+    "release_date": "2022-03-16",
+    "date": "2020-10-26",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "52304",
+    "release_date": "2025-09-04",
+    "date": "2022-03-08",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-11-15",
+    "sensor": "LG03",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "MRL02-RAILWAY CROSSING NAYATOLA TO CHOKI",
+  "block": "Sahebpur Kamal",
+  "sanctioned_km": 4.86,
+  "sanction_year": "2019-2020",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2021-08",
+   "reached_90pct": "2021-08",
+   "km_before": 0.0,
+   "km_after": 1.935
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.402756,
+    "lat": 25.438932
+   },
+   {
+    "at": 0.5,
+    "lon": 86.396774,
+    "lat": 25.445364
+   },
+   {
+    "at": 0.75,
+    "lon": 86.397994,
+    "lat": 25.452797
+   }
+  ],
+  "captures": [
+   {
+    "release": "10",
+    "release_date": "2014-02-20",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": " "
+   },
+   {
+    "release": "7072",
+    "release_date": "2018-03-28",
+    "date": "2011-03-06",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid - India"
+   },
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2017-11-12",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "119",
+    "release_date": "2020-10-14",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2020-03-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "20753",
+    "release_date": "2020-11-18",
+    "date": "2020-05-11",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "10321",
+    "release_date": "2022-03-16",
+    "date": "2020-10-26",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "52304",
+    "release_date": "2025-09-04",
+    "date": "2022-03-08",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-11-15",
+    "sensor": "LG03",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "L022-T01 to Sarlahi purwari tola (VR2)",
+  "block": "Shamho Akha Kurha",
+  "sanctioned_km": 2.605,
+  "sanction_year": "2013-2014",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2017-06",
+   "reached_90pct": "2017-06",
+   "km_before": 1.0,
+   "km_after": 2.605
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.194657,
+    "lat": 25.27688
+   },
+   {
+    "at": 0.5,
+    "lon": 86.200588,
+    "lat": 25.278449
+   },
+   {
+    "at": 0.75,
+    "lon": 86.206687,
+    "lat": 25.277898
+   }
+  ],
+  "captures": [
+   {
+    "release": "7072",
+    "release_date": "2018-03-28",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid - India"
+   },
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2017-11-12",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "10321",
+    "release_date": "2022-03-16",
+    "date": "2020-10-26",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "52304",
+    "release_date": "2025-09-04",
+    "date": "2021-12-27",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-11-09",
+    "sensor": "LG05",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "T01 - JAGAN SAIDPUR",
+  "block": "Shamho Akha Kurha",
+  "sanctioned_km": 1.67,
+  "sanction_year": "2012-2013",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2019-02",
+   "reached_90pct": "2019-02",
+   "km_before": 0.51,
+   "km_after": 1.6
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 86.170887,
+    "lat": 25.283258
+   },
+   {
+    "at": 0.5,
+    "lon": 86.171197,
+    "lat": 25.279863
+   },
+   {
+    "at": 0.75,
+    "lon": 86.173431,
+    "lat": 25.276809
+   }
+  ],
+  "captures": [
+   {
+    "release": "7072",
+    "release_date": "2018-03-28",
+    "date": "2011-02-23",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid - India"
+   },
+   {
+    "release": "18820",
+    "release_date": "2018-10-17",
+    "date": "2017-04-09",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "10321",
+    "release_date": "2022-03-16",
+    "date": "2020-10-26",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid"
+   },
+   {
+    "release": "52304",
+    "release_date": "2025-09-04",
+    "date": "2021-12-27",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2025-11-09",
+    "sensor": "LG05",
+    "res_m": 0.34,
+    "product": "Vivid"
+   }
+  ]
+ },
+ {
+  "road_name": "L030 - NH-28 to Kasba (VR30)",
+  "block": "Teghara",
+  "sanctioned_km": 0.57,
+  "sanction_year": "2008-2009",
+  "work": {
+   "layer": "surface",
+   "first_rise": "2017-12",
+   "reached_90pct": "2017-12",
+   "km_before": 0.0,
+   "km_after": 0.57
+  },
+  "points": [
+   {
+    "at": 0.25,
+    "lon": 85.962142,
+    "lat": 25.493854
+   },
+   {
+    "at": 0.5,
+    "lon": 85.963493,
+    "lat": 25.493509
+   },
+   {
+    "at": 0.75,
+    "lon": 85.964879,
+    "lat": 25.493429
+   }
+  ],
+  "captures": [
+   {
+    "release": "6984",
+    "release_date": "2016-09-14",
+    "date": "2010-02-01",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "India"
+   },
+   {
+    "release": "2168",
+    "release_date": "2018-09-06",
+    "date": "2017-01-15",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Metro"
+   },
+   {
+    "release": "11351",
+    "release_date": "2019-10-09",
+    "date": "2017-04-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Metro"
+   },
+   {
+    "release": "4756",
+    "release_date": "2019-12-12",
+    "date": "2019-02-04",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Metro"
+   },
+   {
+    "release": "16749",
+    "release_date": "2021-10-13",
+    "date": "2020-04-19",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Metro"
+   },
+   {
+    "release": "47471",
+    "release_date": "2022-09-21",
+    "date": "2021-02-23",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "57965",
+    "release_date": "2023-02-23",
+    "date": "2022-10-29",
+    "sensor": "WV02",
+    "res_m": 0.5,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "20337",
+    "release_date": "2024-09-19",
+    "date": "2023-05-19",
+    "sensor": "WV03",
+    "res_m": 0.31,
+    "product": "Vivid Advanced"
+   },
+   {
+    "release": "10842",
+    "release_date": "2026-05-28",
+    "date": "2024-09-22",
+    "sensor": "GE01",
+    "res_m": 0.46,
+    "product": "Vivid Advanced"
+   }
+  ]
+ }
+]
